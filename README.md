@@ -3,7 +3,6 @@ Netlify Status
 
 Data: PostgeSQL managed by Supabase @supabase_io (awsome real-time API).
 Front-end: React + Vite
-UI library: chakra-ui @chakra_ui
 Hosting: Netlify
 Country flags from Flagpedia
 Install
